@@ -35,7 +35,7 @@ To send prints over the network, add your printer's IP address under **Printer s
 - Lays down a **two-layer prime line** along the front-left corner (Z 0.2, then back over it at Z 0.4) for a reliable first extrusion.
 - Retraction minimum travel set to 2 mm.
 
-The start G-code calls firmware macros (`NOZ_CLEAR`, `PRINT_PREPARED`, `START_PRINT`) used by the Creality Hi's Klipper-based firmware. If your firmware is modified and lacks them, edit the start G-code.
+The start G-code calls the Creality Hi's stock firmware macros (`NOZ_CLEAR`, `PRINT_PREPARED`, `START_PRINT`), so it works on a stock Hi with no extra macros installed.
 
 ### Process profiles
 All process profiles share these settings:
@@ -70,6 +70,10 @@ These are starting points. Every PETG brand is a little different, so run a temp
 ## Compatibility
 - Built and tested on OrcaSlicer 2.3.x (one profile was last saved in 2.4.x).
 - Creality Hi with the stock 0.4 mm nozzle.
+
+## Related
+- [creality-hi-tool](https://github.com/jperry004/creality-hi-tool): GUI for Creality Hi fixes, diagnostics and pressure advance tuning
+- [creality-hi-ramming](https://github.com/jperry004/creality-hi-ramming): automatic part removal, with its own OrcaSlicer start/end G-code
 
 ## License
 MIT. Use them, change them, share them.
