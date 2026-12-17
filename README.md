@@ -18,14 +18,37 @@ All profiles are thin overrides on top of OrcaSlicer's built-in Creality Hi syst
 
 ## Installation
 
-1. Download this repo (green **Code** button → **Download ZIP**) and unzip it.
+### Before you start
+These profiles build on OrcaSlicer's own Creality Hi presets, so Orca needs those first. If you haven't set up a Creality Hi in Orca yet:
+1. Open the printer drop-down and click the edit (✎) icon next to **Printer** (or run **Setup Wizard** from the Help menu).
+2. Under **Creality**, tick **Creality Hi 0.4 nozzle** and finish the wizard.
+
+### Option A: import (recommended)
+1. Download this repo: green **Code** button → **Download ZIP**, then unzip it.
 2. In OrcaSlicer, go to **File → Import → Import Configs…**
-3. Select all the `.json` files in `profiles/machine`, `profiles/process` and `profiles/filament`.
-4. Pick **Creality Hi 0.4 - Custom** as your printer, then choose a process and filament profile.
+3. Go into the unzipped `profiles` folder and select all 7 `.json` files from `machine`, `process` and `filament` (one folder at a time works too; do `machine` first).
+4. Orca confirms how many presets it imported.
+5. In the printer drop-down, pick **Creality Hi 0.4 - Custom**.
+6. Pick a process (**Hi - Standard / Quality / Super Quality 0.12 / Strength**) and a filament (**PETG - Hi** or **PETG - Hi - Hot**). They're listed under **User presets**.
 
-> Import the printer profile first (or all at once) so the process and filament profiles have a printer to attach to.
+### Option B: copy the files by hand
+1. Close OrcaSlicer.
+2. Copy the three folders inside `profiles` into Orca's user preset folder, merging with what's there:
+   - Windows: `%APPDATA%\OrcaSlicer\user\default\`
+   - macOS: `~/Library/Application Support/OrcaSlicer/user/default/`
+   - Linux: `~/.config/OrcaSlicer/user/default/`
 
-To send prints over the network, add your printer's IP address under **Printer settings → Connection** after importing. No network settings are included.
+   If you're signed in to an Orca account, use the numbered folder next to `default` instead.
+3. Start OrcaSlicer and pick the presets as in steps 5–6 above.
+
+### After installing
+- **Network printing:** no IP address or API key is included. Add your printer's address under **Printer settings → Connection** (the Wi-Fi icon next to the printer drop-down).
+- **Updating:** import the new files again. Presets with the same name are replaced.
+- **Removing:** select the preset and click the delete (🗑) icon next to it.
+
+### Troubleshooting
+- **Presets don't appear after import:** the Creality Hi system preset isn't installed. Do *Before you start*, then import again.
+- **Filament or process presets are greyed out or missing:** make sure **Creality Hi 0.4 - Custom** is the selected printer.
 
 ## Profile details
 
