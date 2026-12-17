@@ -1,0 +1,41 @@
+{
+    "brim_type": "no_brim",
+    "enable_support": "1",
+    "extra_perimeters_on_overhangs": "1",
+    "filename_format": "{plate_number}-{input_filename_base}_{filament_type[initial_tool]}_{print_time}.gcode",
+    "from": "User",
+    "inherits": "0.16mm Optimal @Creality Hi",
+    "initial_layer_infill_speed": [
+        "22"
+    ],
+    "initial_layer_speed": [
+        "22"
+    ],
+    "name": "Hi - Quality",
+    "outer_wall_acceleration": [
+        "2000"
+    ],
+    "outer_wall_speed": [
+        "50"
+    ],
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "print_settings_id": "Hi - Quality",
+    "raft_first_layer_expansion": "9",
+    "skirt_distance": "22",
+    "skirt_height": "2",
+    "skirt_loops": "2",
+    "skirt_speed": "22",
+    "sparse_infill_pattern": "crosshatch",
+    "support_object_first_layer_gap": "0.6",
+    "support_object_xy_distance": "1",
+    "support_on_build_plate_only": "1",
+    "support_top_z_distance": "0.24",
+    "support_type": "tree(auto)",
+    "version": "2.3.2.50",
+    "wall_loops": "3"
+}
